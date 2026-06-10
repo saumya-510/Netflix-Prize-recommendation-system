@@ -1,0 +1,16 @@
+# Large data files - download from Kaggle
+data/netflix_sample.csv
+data/netflix_filtered.csv
+
+# Trained model files (large)
+models/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+
+# Slide QA images
+report/slide-*.jpg
+report/Presentation.pdf

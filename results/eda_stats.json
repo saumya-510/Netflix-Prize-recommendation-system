@@ -1,0 +1,10 @@
+{
+  "n_ratings": 1500000,
+  "n_users": 322923,
+  "n_movies_sample": 4496,
+  "sparsity_pct": 99.8967,
+  "mean_rating": 3.6,
+  "median_ratings_per_user": 3.0,
+  "mean_ratings_per_user": 4.6,
+  "top10pct_users_hold_pct_ratings": 36.6
+}

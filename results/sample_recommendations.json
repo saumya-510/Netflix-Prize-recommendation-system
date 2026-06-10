@@ -1,0 +1,326 @@
+{
+  "power_user_1": {
+    "user_id": 1376,
+    "n_ratings": 498,
+    "history": [
+      {
+        "title": "Pink Floyd 34",
+        "year": 1992,
+        "genre": "Crime",
+        "rating": 5
+      },
+      {
+        "title": "The Perfect Storm 30",
+        "year": 1990,
+        "genre": "Adventure",
+        "rating": 5
+      },
+      {
+        "title": "Midnight Express 29",
+        "year": 1981,
+        "genre": "Animation",
+        "rating": 5
+      },
+      {
+        "title": "The Perfect Storm 33",
+        "year": 1995,
+        "genre": "Documentary",
+        "rating": 5
+      },
+      {
+        "title": "The Final Cut 12",
+        "year": 2000,
+        "genre": "Mystery",
+        "rating": 5
+      }
+    ],
+    "recs": [
+      {
+        "movie_id": 1190,
+        "title": "Western Front 23",
+        "year": 2004,
+        "genre": "Action",
+        "predicted_rating": 4.44
+      },
+      {
+        "movie_id": 1379,
+        "title": "The Last Horizon 27",
+        "year": 1998,
+        "genre": "Horror",
+        "predicted_rating": 4.38
+      },
+      {
+        "movie_id": 991,
+        "title": "Shadow Play 19",
+        "year": 2003,
+        "genre": "Romance",
+        "predicted_rating": 4.35
+      },
+      {
+        "movie_id": 1978,
+        "title": "The Long Road 38",
+        "year": 1985,
+        "genre": "Mystery",
+        "predicted_rating": 4.28
+      },
+      {
+        "movie_id": 218,
+        "title": "The Forgotten Path 5",
+        "year": 1991,
+        "genre": "Horror",
+        "predicted_rating": 4.27
+      },
+      {
+        "movie_id": 811,
+        "title": "Midnight Express 16",
+        "year": 2003,
+        "genre": "Sci-Fi",
+        "predicted_rating": 4.27
+      },
+      {
+        "movie_id": 701,
+        "title": "The Final Cut 14",
+        "year": 2001,
+        "genre": "Drama",
+        "predicted_rating": 4.26
+      },
+      {
+        "movie_id": 894,
+        "title": "Orange County 17",
+        "year": 1994,
+        "genre": "Drama",
+        "predicted_rating": 4.26
+      },
+      {
+        "movie_id": 153,
+        "title": "Yellow Brick 3",
+        "year": 1993,
+        "genre": "Drama",
+        "predicted_rating": 4.24
+      },
+      {
+        "movie_id": 1338,
+        "title": "Broken Dreams 26",
+        "year": 2001,
+        "genre": "Sci-Fi",
+        "predicted_rating": 4.23
+      }
+    ]
+  },
+  "power_user_2": {
+    "user_id": 1697,
+    "n_ratings": 496,
+    "history": [
+      {
+        "title": "The Great Escape 23",
+        "year": 1996,
+        "genre": "Romance",
+        "rating": 5
+      },
+      {
+        "title": "Purple Rain 12",
+        "year": 1996,
+        "genre": "Thriller",
+        "rating": 5
+      },
+      {
+        "title": "White Noise 3",
+        "year": 1994,
+        "genre": "Mystery",
+        "rating": 5
+      },
+      {
+        "title": "River Deep 5",
+        "year": 2002,
+        "genre": "Mystery",
+        "rating": 5
+      },
+      {
+        "title": "Fire and Ice 33",
+        "year": 2004,
+        "genre": "Documentary",
+        "rating": 5
+      }
+    ],
+    "recs": [
+      {
+        "movie_id": 392,
+        "title": "Northern Lights 8",
+        "year": 1989,
+        "genre": "Mystery",
+        "predicted_rating": 5
+      },
+      {
+        "movie_id": 1366,
+        "title": "Black Swan 26",
+        "year": 1992,
+        "genre": "Comedy",
+        "predicted_rating": 5
+      },
+      {
+        "movie_id": 835,
+        "title": "White Noise 16",
+        "year": 1984,
+        "genre": "Fantasy",
+        "predicted_rating": 5
+      },
+      {
+        "movie_id": 854,
+        "title": "The Forgotten Path 17",
+        "year": 1992,
+        "genre": "Thriller",
+        "predicted_rating": 5
+      },
+      {
+        "movie_id": 374,
+        "title": "Beyond the Stars 8",
+        "year": 2000,
+        "genre": "Sci-Fi",
+        "predicted_rating": 5
+      },
+      {
+        "movie_id": 789,
+        "title": "Yellow Brick 15",
+        "year": 1988,
+        "genre": "Thriller",
+        "predicted_rating": 5
+      },
+      {
+        "movie_id": 1646,
+        "title": "Beyond the Stars 32",
+        "year": 1986,
+        "genre": "Drama",
+        "predicted_rating": 5
+      },
+      {
+        "movie_id": 123,
+        "title": "The Long Road 3",
+        "year": 1989,
+        "genre": "Action",
+        "predicted_rating": 5
+      },
+      {
+        "movie_id": 1804,
+        "title": "City of Shadows 35",
+        "year": 1984,
+        "genre": "Crime",
+        "predicted_rating": 5
+      },
+      {
+        "movie_id": 1216,
+        "title": "Golden Gate 23",
+        "year": 1983,
+        "genre": "Thriller",
+        "predicted_rating": 5
+      }
+    ]
+  },
+  "sparse_user": {
+    "user_id": 1278,
+    "n_ratings": 25,
+    "history": [
+      {
+        "title": "Midnight Express 30",
+        "year": 1996,
+        "genre": "Adventure",
+        "rating": 5
+      },
+      {
+        "title": "Ocean's Dream 8",
+        "year": 1993,
+        "genre": "Mystery",
+        "rating": 5
+      },
+      {
+        "title": "Red Dragon 30",
+        "year": 1988,
+        "genre": "Animation",
+        "rating": 4
+      },
+      {
+        "title": "The Last Horizon 35",
+        "year": 1993,
+        "genre": "Animation",
+        "rating": 4
+      },
+      {
+        "title": "Lost in Paradise 20",
+        "year": 2004,
+        "genre": "Comedy",
+        "rating": 4
+      }
+    ],
+    "recs": [
+      {
+        "movie_id": 1211,
+        "title": "Purple Rain 23",
+        "year": 1994,
+        "genre": "Comedy",
+        "predicted_rating": 4.65
+      },
+      {
+        "movie_id": 950,
+        "title": "Silver Screen 18",
+        "year": 1989,
+        "genre": "Thriller",
+        "predicted_rating": 4.49
+      },
+      {
+        "movie_id": 123,
+        "title": "The Long Road 3",
+        "year": 1989,
+        "genre": "Action",
+        "predicted_rating": 4.45
+      },
+      {
+        "movie_id": 938,
+        "title": "Shadow Play 18",
+        "year": 1983,
+        "genre": "Sci-Fi",
+        "predicted_rating": 4.41
+      },
+      {
+        "movie_id": 1489,
+        "title": "Silent Storm 29",
+        "year": 2004,
+        "genre": "Crime",
+        "predicted_rating": 4.41
+      },
+      {
+        "movie_id": 1117,
+        "title": "Heart of Fire 22",
+        "year": 1992,
+        "genre": "Thriller",
+        "predicted_rating": 4.41
+      },
+      {
+        "movie_id": 392,
+        "title": "Northern Lights 8",
+        "year": 1989,
+        "genre": "Mystery",
+        "predicted_rating": 4.37
+      },
+      {
+        "movie_id": 66,
+        "title": "Broken Dreams 2",
+        "year": 1982,
+        "genre": "Drama",
+        "predicted_rating": 4.37
+      },
+      {
+        "movie_id": 914,
+        "title": "Broken Dreams 18",
+        "year": 1999,
+        "genre": "Documentary",
+        "predicted_rating": 4.34
+      },
+      {
+        "movie_id": 683,
+        "title": "Yellow Brick 13",
+        "year": 1985,
+        "genre": "Adventure",
+        "predicted_rating": 4.31
+      }
+    ]
+  }
+}

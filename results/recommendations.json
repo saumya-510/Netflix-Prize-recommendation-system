@@ -1,0 +1,285 @@
+{
+  "recommendations": {
+    "Power User A  (many ratings)": {
+      "user_id": 305344,
+      "n_ratings": 126,
+      "history": [
+        {
+          "title": "The Kentuckian",
+          "year": 1955.0,
+          "rating": 5
+        },
+        {
+          "title": "Concert for George",
+          "year": 2003.0,
+          "rating": 5
+        },
+        {
+          "title": "Regarding Henry",
+          "year": 1991.0,
+          "rating": 5
+        },
+        {
+          "title": "Death Wish",
+          "year": 1974.0,
+          "rating": 5
+        },
+        {
+          "title": "Man on Fire",
+          "year": 2004.0,
+          "rating": 5
+        }
+      ],
+      "recommendations": [
+        {
+          "movie_id": 1947,
+          "title": "Gilmore Girls: Season 3",
+          "year": 2002.0,
+          "predicted_rating": 3.89
+        },
+        {
+          "movie_id": 577,
+          "title": "The Twilight Zone: Vol. 36",
+          "year": 1961.0,
+          "predicted_rating": 3.84
+        },
+        {
+          "movie_id": 1795,
+          "title": "MASH: Season 7",
+          "year": 1978.0,
+          "predicted_rating": 3.81
+        },
+        {
+          "movie_id": 886,
+          "title": "Ray",
+          "year": 2004.0,
+          "predicted_rating": 3.76
+        },
+        {
+          "movie_id": 1110,
+          "title": "Secondhand Lions",
+          "year": 2003.0,
+          "predicted_rating": 3.75
+        },
+        {
+          "movie_id": 1901,
+          "title": "Cheech & Chong's Up in Smoke",
+          "year": 1978.0,
+          "predicted_rating": 3.7
+        },
+        {
+          "movie_id": 3605,
+          "title": "The Wizard of Oz: Collector's Edition",
+          "year": 1939.0,
+          "predicted_rating": 3.66
+        },
+        {
+          "movie_id": 2178,
+          "title": "Movie 2178",
+          "year": "N/A",
+          "predicted_rating": 3.64
+        },
+        {
+          "movie_id": 1148,
+          "title": "For Your Eyes Only",
+          "year": 1981.0,
+          "predicted_rating": 3.62
+        },
+        {
+          "movie_id": 2040,
+          "title": "Star Trek: The Next Generation: Season 5",
+          "year": 1991.0,
+          "predicted_rating": 3.59
+        }
+      ]
+    },
+    "Power User B  (many ratings)": {
+      "user_id": 387418,
+      "n_ratings": 97,
+      "history": [
+        {
+          "title": "Muriel's Wedding",
+          "year": 1994.0,
+          "rating": 5
+        },
+        {
+          "title": "Velvet Goldmine",
+          "year": 1998.0,
+          "rating": 5
+        },
+        {
+          "title": "Six Degrees of Separation",
+          "year": 1993.0,
+          "rating": 5
+        },
+        {
+          "title": "The Flintstones",
+          "year": 1994.0,
+          "rating": 4
+        },
+        {
+          "title": "Saturday Night Live: The Best of Eddie Murphy",
+          "year": 2000.0,
+          "rating": 4
+        }
+      ],
+      "recommendations": [
+        {
+          "movie_id": 3315,
+          "title": "The Maltese Falcon",
+          "year": 1941.0,
+          "predicted_rating": 3.77
+        },
+        {
+          "movie_id": 2172,
+          "title": "The Simpsons: Season 3",
+          "year": 1991.0,
+          "predicted_rating": 3.64
+        },
+        {
+          "movie_id": 3456,
+          "title": "Lost: Season 1",
+          "year": 2004.0,
+          "predicted_rating": 3.57
+        },
+        {
+          "movie_id": 2452,
+          "title": "Lord of the Rings: The Fellowship of the Ring",
+          "year": 2001.0,
+          "predicted_rating": 3.56
+        },
+        {
+          "movie_id": 3444,
+          "title": "Family Guy: Freakin' Sweet Collection",
+          "year": 2004.0,
+          "predicted_rating": 3.48
+        },
+        {
+          "movie_id": 3446,
+          "title": "Spirited Away",
+          "year": 2002.0,
+          "predicted_rating": 3.48
+        },
+        {
+          "movie_id": 3046,
+          "title": "The Simpsons: Treehouse of Horror",
+          "year": 1990.0,
+          "predicted_rating": 3.46
+        },
+        {
+          "movie_id": 2408,
+          "title": "My Man Godfrey",
+          "year": 1936.0,
+          "predicted_rating": 3.44
+        },
+        {
+          "movie_id": 1300,
+          "title": "Return of the Dragon",
+          "year": 1973.0,
+          "predicted_rating": 3.42
+        },
+        {
+          "movie_id": 1255,
+          "title": "Better Off Dead",
+          "year": 1985.0,
+          "predicted_rating": 3.41
+        }
+      ]
+    },
+    "Sparse User   (few ratings)": {
+      "user_id": 2151938,
+      "n_ratings": 22,
+      "history": [
+        {
+          "title": "Kill Bill: Vol. 2",
+          "year": 2004.0,
+          "rating": 5
+        },
+        {
+          "title": "The Professional",
+          "year": 1994.0,
+          "rating": 5
+        },
+        {
+          "title": "The Vanishing",
+          "year": 1993.0,
+          "rating": 5
+        },
+        {
+          "title": "N/A",
+          "year": "N/A",
+          "rating": 5
+        },
+        {
+          "title": "Lilo and Stitch",
+          "year": 2002.0,
+          "rating": 4
+        }
+      ],
+      "recommendations": [
+        {
+          "movie_id": 241,
+          "title": "North by Northwest",
+          "year": 1959.0,
+          "predicted_rating": 4.99
+        },
+        {
+          "movie_id": 3456,
+          "title": "Lost: Season 1",
+          "year": 2004.0,
+          "predicted_rating": 4.86
+        },
+        {
+          "movie_id": 4306,
+          "title": "The Sixth Sense",
+          "year": 1999.0,
+          "predicted_rating": 4.81
+        },
+        {
+          "movie_id": 1020,
+          "title": "The Simpsons: Season 1",
+          "year": 1989.0,
+          "predicted_rating": 4.75
+        },
+        {
+          "movie_id": 2452,
+          "title": "Lord of the Rings: The Fellowship of the Ring",
+          "year": 2001.0,
+          "predicted_rating": 4.71
+        },
+        {
+          "movie_id": 1476,
+          "title": "Six Feet Under: Season 4",
+          "year": 2004.0,
+          "predicted_rating": 4.71
+        },
+        {
+          "movie_id": 2102,
+          "title": "The Simpsons: Season 6",
+          "year": 1994.0,
+          "predicted_rating": 4.7
+        },
+        {
+          "movie_id": 3962,
+          "title": "Finding Nemo (Widescreen)",
+          "year": 2003.0,
+          "predicted_rating": 4.67
+        },
+        {
+          "movie_id": 3348,
+          "title": "George Carlin: Complaints and Grievances",
+          "year": 2001.0,
+          "predicted_rating": 4.65
+        },
+        {
+          "movie_id": 1795,
+          "title": "MASH: Season 7",
+          "year": 1978.0,
+          "predicted_rating": 4.64
+        }
+      ]
+    }
+  },
+  "success_cases": [],
+  "failure_cases": []
+}
