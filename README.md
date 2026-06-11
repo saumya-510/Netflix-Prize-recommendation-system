@@ -33,10 +33,14 @@ netflix-recsys/
 ├── models/                       <- Saved .pkl model files
 ├── plots/                        <- 10 publication-quality PNG plots
 ├── results/                      <- metrics.json, recommendations.json
+├── report/
+│   ├── Technical_Report.pdf      <- 10-page technical report (Deliverable 1)
+│   ├── Presentation.pptx         <- 8-slide presentation (Deliverable 3)
 ├── run_all.py                    <- Runs entire pipeline
 ├── requirements.txt
 └── README.md
 ```
+
 
 ---
 
