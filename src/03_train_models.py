@@ -1,5 +1,5 @@
 """
-03_train_models.py — Train SVD and KNN models + comparison plots
+03_train_models.py -- Train SVD and KNN models + comparison plots
 """
 import pickle, time, json, os
 import numpy as np
@@ -16,9 +16,9 @@ with open('models/testset.pkl', 'rb') as f: testset  = pickle.load(f)
 
 print("="*55); print("MODEL TRAINING"); print("="*55)
 
-# ══ MODEL A: SVD ══════════════════════════════════════════
-print("\n[1/2] SVD — Matrix Factorization")
-print("  Factorizes R ≈ P×Q^T where P=user factors, Q=movie factors")
+#  MODEL A: SVD 
+print("\n[1/2] SVD -- Matrix Factorization")
+print("  Factorizes R  PxQ^T where P=user factors, Q=movie factors")
 print("  Trained via SGD on known ratings")
 t0 = time.time()
 svd = SVD(n_factors=150, n_epochs=30, lr_all=0.005, reg_all=0.02, random_state=42)
@@ -29,8 +29,8 @@ svd_rmse  = accuracy.rmse(svd_preds, verbose=False)
 svd_mae   = accuracy.mae(svd_preds,  verbose=False)
 print(f"  Done in {svd_time:.1f}s  RMSE={svd_rmse:.4f}  MAE={svd_mae:.4f}")
 
-# ══ MODEL B: KNN With Means ════════════════════════════════
-print("\n[2/2] KNN With Means — User-Based Collaborative Filtering")
+#  MODEL B: KNN With Means 
+print("\n[2/2] KNN With Means -- User-Based Collaborative Filtering")
 print("  Finds similar users, predicts via weighted mean-adjusted ratings")
 t0 = time.time()
 knn = KNNWithMeans(k=40, min_k=3,
@@ -51,12 +51,12 @@ with open('models/knn_preds.pkl','wb') as f: pickle.dump(knn_preds, f)
 json.dump({'svd_rmse':svd_rmse,'knn_rmse':knn_rmse,'svd_time':svd_time,'knn_time':knn_time},
           open('results/training_summary.json','w'), indent=2)
 
-# ══ PLOT 1: Predicted vs Actual ═══════════════════════════
+#  PLOT 1: Predicted vs Actual 
 fig, axes = plt.subplots(1, 2, figsize=(13,5))
 fig.patch.set_facecolor('#FAFAFA')
 fig.suptitle('Predicted vs Actual Ratings', fontsize=14, fontweight='bold')
 for ax, (name, preds, rmse, color) in zip(axes, [
-    ('SVD — Matrix Factorization', svd_preds, svd_rmse, PAL[0]),
+    ('SVD -- Matrix Factorization', svd_preds, svd_rmse, PAL[0]),
     ('KNN User-Based CF',          knn_preds, knn_rmse, PAL[1])]):
     sample = preds[:4000]
     actual = np.array([p.r_ui for p in sample]) + np.random.normal(0, 0.07, len(sample))
@@ -72,10 +72,10 @@ plt.tight_layout()
 plt.savefig('plots/05_predicted_vs_actual.png', dpi=150, bbox_inches='tight', facecolor='#FAFAFA')
 plt.close(); print("\nSaved: plots/05_predicted_vs_actual.png")
 
-# ══ PLOT 2: Error distribution ════════════════════════════
+#  PLOT 2: Error distribution 
 fig, axes = plt.subplots(1, 2, figsize=(13,4))
 fig.patch.set_facecolor('#FAFAFA')
-fig.suptitle('Prediction Error Distribution  (Actual − Predicted)', fontsize=13, fontweight='bold')
+fig.suptitle('Prediction Error Distribution  (Actual  Predicted)', fontsize=13, fontweight='bold')
 for ax, (name, preds, rmse, color) in zip(axes, [
     ('SVD',          svd_preds, svd_rmse, PAL[0]),
     ('KNN User-Based', knn_preds, knn_rmse, PAL[1])]):
@@ -84,7 +84,7 @@ for ax, (name, preds, rmse, color) in zip(axes, [
     ax.axvline(0, color='black', lw=1.5, ls='--')
     ax.set_title(f'{name}  |  RMSE={rmse:.4f}', fontweight='bold')
     ax.set_xlabel('Error'); ax.set_ylabel('Count')
-    ax.text(0.97, 0.94, f'μ={np.mean(errors):.3f}\nσ={np.std(errors):.3f}',
+    ax.text(0.97, 0.94, f'={np.mean(errors):.3f}\n={np.std(errors):.3f}',
             transform=ax.transAxes, ha='right', va='top', fontsize=9,
             bbox=dict(boxstyle='round', fc='white', alpha=0.85))
 plt.tight_layout()

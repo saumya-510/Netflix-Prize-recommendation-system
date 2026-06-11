@@ -1,5 +1,5 @@
 """
-01_eda.py — Exploratory Data Analysis on real Netflix Prize data
+01_eda.py -- Exploratory Data Analysis on real Netflix Prize data
 Generates 4 publication-quality plots saved to plots/
 """
 import pandas as pd
@@ -15,7 +15,7 @@ os.makedirs('../results', exist_ok=True)
 plt.rcParams.update({'font.family':'DejaVu Sans','axes.spines.top':False,'axes.spines.right':False})
 PAL = ['#E50914','#221F1F','#564d4d','#B81D24','#F5F5F1','#831010']
 
-# ── Load ───────────────────────────────────────────────────
+#  Load 
 df     = pd.read_csv('data/netflix_sample.csv')
 movies = pd.read_csv('data/movies.csv', encoding='latin-1', header=None,
                      names=['movie_id','year','title'], on_bad_lines='skip')
@@ -35,14 +35,14 @@ print(f"Unique movies    : {n_movies:,}")
 print(f"Matrix sparsity  : {sparsity:.4%}")
 print(f"Mean rating      : {df['rating'].mean():.3f}")
 print(f"Std  rating      : {df['rating'].std():.3f}")
-print(f"Date range       : {df['date'].min().date()} → {df['date'].max().date()}")
+print(f"Date range       : {df['date'].min().date()} -> {df['date'].max().date()}")
 
 rpu = df.groupby('user_id')['rating'].count()
 rpm = df.groupby('movie_id')['rating'].count()
 
-# ═══════════════════════════════════════════════════════════
-# PLOT 1 — Six-panel EDA overview
-# ═══════════════════════════════════════════════════════════
+# 
+# PLOT 1 -- Six-panel EDA overview
+# 
 fig = plt.figure(figsize=(18, 12))
 fig.patch.set_facecolor('#FAFAFA')
 gs  = gridspec.GridSpec(2, 3, figure=fig, hspace=0.42, wspace=0.35)
@@ -97,7 +97,7 @@ well_rated  = movie_stats[movie_stats['cnt'] >= 100]
 ax5.hist(well_rated['avg'], bins=40, color='#70AD47', edgecolor='white', linewidth=0.4)
 ax5.axvline(well_rated['avg'].mean(), color=PAL[0], lw=2, ls='--',
             label=f"Mean = {well_rated['avg'].mean():.2f}")
-ax5.set_title('Avg Rating per Movie\n(≥100 ratings)', fontweight='bold', fontsize=12)
+ax5.set_title('Avg Rating per Movie\n(>=100 ratings)', fontweight='bold', fontsize=12)
 ax5.set_xlabel('Average Star Rating'); ax5.set_ylabel('Number of Movies')
 ax5.legend(fontsize=9)
 
@@ -112,15 +112,15 @@ ax6.set_title('Rating Volume Over Time\n(quarterly)', fontweight='bold', fontsiz
 ax6.set_xlabel('Date'); ax6.set_ylabel('Ratings per Quarter')
 ax6.tick_params(axis='x', rotation=30)
 
-fig.suptitle('Netflix Prize Dataset — Exploratory Data Analysis',
+fig.suptitle('Netflix Prize Dataset -- Exploratory Data Analysis',
              fontsize=16, fontweight='bold', y=1.01, color='#221F1F')
 plt.savefig('plots/01_eda_overview.png', dpi=150, bbox_inches='tight', facecolor='#FAFAFA')
 plt.close()
 print("Saved: plots/01_eda_overview.png")
 
-# ═══════════════════════════════════════════════════════════
-# PLOT 2 — User segmentation & Lorenz curve
-# ═══════════════════════════════════════════════════════════
+# 
+# PLOT 2 -- User segmentation & Lorenz curve
+# 
 fig, axes = plt.subplots(1, 2, figsize=(13, 5))
 fig.patch.set_facecolor('#FAFAFA')
 
@@ -143,12 +143,12 @@ axes[1].plot(cum_users, cum_ratings, color=PAL[0], lw=2.5, label='Netflix data')
 axes[1].plot([0,100],[0,100], 'k--', lw=1, alpha=0.5, label='Perfect equality')
 idx10 = int(len(cum_users)*0.9)
 pct = 100 - cum_ratings[idx10]
-axes[1].annotate(f'Top 10% users\n→ {pct:.0f}% of ratings',
+axes[1].annotate(f'Top 10% users\n-> {pct:.0f}% of ratings',
     xy=(cum_users[idx10], cum_ratings[idx10]),
     xytext=(45, 20), fontsize=9,
     arrowprops=dict(arrowstyle='->', color=PAL[0]),
     bbox=dict(boxstyle='round', facecolor='white', alpha=0.8))
-axes[1].set_xlabel('Cumulative % of Users (least → most active)')
+axes[1].set_xlabel('Cumulative % of Users (least -> most active)')
 axes[1].set_ylabel('Cumulative % of Ratings')
 axes[1].set_title('Rating Inequality (Lorenz Curve)', fontweight='bold', fontsize=12)
 axes[1].legend(fontsize=9)
@@ -158,9 +158,9 @@ plt.savefig('plots/02_user_analysis.png', dpi=150, bbox_inches='tight', facecolo
 plt.close()
 print("Saved: plots/02_user_analysis.png")
 
-# ═══════════════════════════════════════════════════════════
-# PLOT 3 — Sparsity heatmap
-# ═══════════════════════════════════════════════════════════
+# 
+# PLOT 3 -- Sparsity heatmap
+# 
 fig, ax = plt.subplots(figsize=(11, 7))
 fig.patch.set_facecolor('#FAFAFA')
 top_u  = rpu.nlargest(50).index
@@ -172,7 +172,7 @@ sns.heatmap(mat, cmap='YlOrRd', vmin=1, vmax=5,
             linewidths=0.15, linecolor='#eeeeee', ax=ax,
             cbar_kws={'label':'Rating','shrink':0.8},
             mask=mat.isna())
-ax.set_title(f'User–Movie Rating Matrix  (Top 50 users × Top 50 movies)\n'
+ax.set_title(f'User-Movie Rating Matrix  (Top 50 users x Top 50 movies)\n'
              f'Grey = unrated  |  Overall sample sparsity = {sparsity:.1%}',
              fontweight='bold', fontsize=12)
 ax.set_xlabel('Movie ID'); ax.set_ylabel('User ID')
@@ -182,9 +182,9 @@ plt.savefig('plots/03_sparsity_heatmap.png', dpi=150, bbox_inches='tight', facec
 plt.close()
 print("Saved: plots/03_sparsity_heatmap.png")
 
-# ═══════════════════════════════════════════════════════════
-# PLOT 4 — Top & bottom rated movies
-# ═══════════════════════════════════════════════════════════
+# 
+# PLOT 4 -- Top & bottom rated movies
+# 
 fig, axes = plt.subplots(1, 2, figsize=(15, 6))
 fig.patch.set_facecolor('#FAFAFA')
 well = movie_stats[movie_stats['cnt'] >= 200].merge(movies[['movie_id','title']], on='movie_id', how='left')
@@ -196,7 +196,7 @@ axes[0].barh(range(len(top15)), top15['avg'].values, color=PAL[0], edgecolor='wh
 axes[0].set_yticks(range(len(top15)))
 axes[0].set_yticklabels(top15['short'].values, fontsize=8)
 axes[0].set_xlim(3.5, 5.2)
-axes[0].set_title('Top 15 Highest-Rated Movies\n(≥200 ratings)', fontweight='bold', fontsize=12)
+axes[0].set_title('Top 15 Highest-Rated Movies\n(>=200 ratings)', fontweight='bold', fontsize=12)
 axes[0].set_xlabel('Average Rating')
 for i, (avg, cnt) in enumerate(zip(top15['avg'], top15['cnt'])):
     axes[0].text(avg+0.02, i, f'{avg:.2f}  n={cnt:,}', va='center', fontsize=7.5)
@@ -205,7 +205,7 @@ axes[0].invert_yaxis()
 axes[1].barh(range(len(bot15)), bot15['avg'].values, color='#4472C4', edgecolor='white')
 axes[1].set_yticks(range(len(bot15)))
 axes[1].set_yticklabels(bot15['short'].values, fontsize=8)
-axes[1].set_title('Bottom 15 Lowest-Rated Movies\n(≥200 ratings)', fontweight='bold', fontsize=12)
+axes[1].set_title('Bottom 15 Lowest-Rated Movies\n(>=200 ratings)', fontweight='bold', fontsize=12)
 axes[1].set_xlabel('Average Rating')
 for i, (avg, cnt) in enumerate(zip(bot15['avg'], bot15['cnt'])):
     axes[1].text(bot15['avg'].min()+0.05, i, f'{avg:.2f}  n={cnt:,}', va='center', fontsize=7.5)
@@ -227,4 +227,4 @@ stats = {
 }
 with open('results/eda_stats.json','w') as f: json.dump(stats, f, indent=2)
 print("Saved: results/eda_stats.json")
-print("\nEDA COMPLETE — 4 plots in plots/")
+print("\nEDA COMPLETE -- 4 plots in plots/")

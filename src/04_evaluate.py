@@ -1,5 +1,5 @@
 """
-04_evaluate.py — Full evaluation: RMSE + MAP@10 (mandatory) + extras
+04_evaluate.py -- Full evaluation: RMSE + MAP@10 (mandatory) + extras
 """
 import pickle, json, os
 import numpy as np, pandas as pd
@@ -13,7 +13,7 @@ PAL = ['#E50914','#4472C4','#70AD47','#ED7D31']
 with open('models/svd_preds.pkl','rb') as f: svd_preds = pickle.load(f)
 with open('models/knn_preds.pkl','rb') as f: knn_preds = pickle.load(f)
 
-# ══ METRIC FUNCTIONS ══════════════════════════════════════
+#  METRIC FUNCTIONS 
 def rmse(preds):
     return np.sqrt(np.mean([(p.r_ui-p.est)**2 for p in preds]))
 
@@ -28,7 +28,7 @@ def compute_map_at_k(preds, k=10, threshold=3.5):
       - Sort test predictions by PREDICTED score (= our ranked list)
       - Walk top-K; each relevant hit adds Precision@position
       - AP = sum / min(|relevant|, K)
-    MAP = mean AP across users with ≥1 relevant item
+    MAP = mean AP across users with >=1 relevant item
     """
     user_p = defaultdict(list)
     for p in preds:
@@ -59,7 +59,7 @@ def precision_recall_at_k(preds, k=10, threshold=3.5):
             rec.append(n_hits/n_rel)
     return float(np.mean(prec)), float(np.mean(rec))
 
-# ══ COMPUTE ALL ════════════════════════════════════════════
+#  COMPUTE ALL 
 print("="*62); print("EVALUATION RESULTS  (Real Netflix Prize Data)"); print("="*62)
 
 results = {}
@@ -71,22 +71,22 @@ for name, preds in [('SVD', svd_preds), ('KNN_UserBased', knn_preds)]:
     results[name] = {'RMSE':round(r,4),'MAE':round(m,4),
                      'MAP@10':round(map10,4),'Precision@10':round(p10,4),'Recall@10':round(r10,4)}
     print(f"\n{name}:")
-    print(f"  RMSE         : {r:.4f}   ← mandatory")
+    print(f"  RMSE         : {r:.4f}   <- mandatory")
     print(f"  MAE          : {m:.4f}")
-    print(f"  MAP@10       : {map10:.4f}   ← mandatory (threshold=3.5)")
+    print(f"  MAP@10       : {map10:.4f}   <- mandatory (threshold=3.5)")
     print(f"  Precision@10 : {p10:.4f}")
     print(f"  Recall@10    : {r10:.4f}")
 
 with open('results/metrics.json','w') as f: json.dump(results, f, indent=2)
 print("\nSaved: results/metrics.json")
 
-# ══ PLOT 1: Model comparison bar chart ═════════════════════
+#  PLOT 1: Model comparison bar chart 
 metrics = ['RMSE','MAE','MAP@10','Precision@10','Recall@10']
 x = np.arange(len(metrics))
 w = 0.35
 fig, axes = plt.subplots(1, 2, figsize=(15,5))
 fig.patch.set_facecolor('#FAFAFA')
-fig.suptitle('Model Comparison — SVD vs KNN User-Based Collaborative Filtering',
+fig.suptitle('Model Comparison -- SVD vs KNN User-Based Collaborative Filtering',
              fontsize=14, fontweight='bold')
 
 # All metrics
@@ -122,7 +122,7 @@ plt.tight_layout()
 plt.savefig('plots/07_model_comparison.png', dpi=150, bbox_inches='tight', facecolor='#FAFAFA')
 plt.close(); print("Saved: plots/07_model_comparison.png")
 
-# ══ PLOT 2: MAP@K curve ═══════════════════════════════════
+#  PLOT 2: MAP@K curve 
 fig, ax = plt.subplots(figsize=(9,5))
 fig.patch.set_facecolor('#FAFAFA')
 k_vals = list(range(1,16))
@@ -137,7 +137,7 @@ plt.tight_layout()
 plt.savefig('plots/08_map_k_curve.png', dpi=150, bbox_inches='tight', facecolor='#FAFAFA')
 plt.close(); print("Saved: plots/08_map_k_curve.png")
 
-# ══ Summary table ══════════════════════════════════════════
+#  Summary table 
 df_r = pd.DataFrame(results).T
 print("\n" + "="*62)
 print("FINAL METRICS TABLE")
